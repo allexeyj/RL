@@ -1,0 +1,375 @@
+~/Desktop/ml-agents-develop/ml-agents-develop ❯ mlagents-learn config/ppo/DoggyAgent.yaml --run-id=dog_new_v2                                                                              х INT Py mlagents_2
+/Users/round_tensor/Desktop/ml-agents-develop/ml-agents-develop/ml-agents/mlagents/torch_utils/torch.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+
+            ┐  ╖
+        ╓╖╬│╡  ││╬╖╖
+    ╓╖╬│││││┘  ╬│││││╬╖
+ ╖╬│││││╬╜        ╙╬│││││╖╖                               ╗╗╗
+ ╬╬╬╬╖││╦╖        ╖╬││╗╣╣╣╬      ╟╣╣╬    ╟╣╣╣             ╜╜╜  ╟╣╣
+ ╬╬╬╬╬╬╬╬╖│╬╖╖╓╬╪│╓╣╣╣╣╣╣╣╬      ╟╣╣╬    ╟╣╣╣ ╒╣╣╖╗╣╣╣╗   ╣╣╣ ╣╣╣╣╣╣ ╟╣╣╖   ╣╣╣
+ ╬╬╬╬┐  ╙╬╬╬╬│╓╣╣╣╝╜  ╫╣╣╣╬      ╟╣╣╬    ╟╣╣╣ ╟╣╣╣╙ ╙╣╣╣  ╣╣╣ ╙╟╣╣╜╙  ╫╣╣  ╟╣╣
+ ╬╬╬╬┐     ╙╬╬╣╣      ╫╣╣╣╬      ╟╣╣╬    ╟╣╣╣ ╟╣╣╬   ╣╣╣  ╣╣╣  ╟╣╣     ╣╣╣┌╣╣╜
+ ╬╬╬╜       ╬╬╣╣      ╙╝╣╣╬      ╙╣╣╣╗╖╓╗╣╣╣╜ ╟╣╣╬   ╣╣╣  ╣╣╣  ╟╣╣╦╓    ╣╣╣╣╣
+ ╙   ╓╦╖    ╬╬╣╣   ╓╗╗╖            ╙╝╣╣╣╣╝╜   ╘╝╝╜   ╝╝╝  ╝╝╝   ╙╣╣╣    ╟╣╣╣
+   ╩╬╬╬╬╬╬╦╦╬╬╣╣╗╣╣╣╣╣╣╣╝                                             ╫╣╣╣╣
+      ╙╬╬╬╬╬╬╬╣╣╣╣╣╣╝╜
+          ╙╬╬╬╣╣╣╜
+             ╙
+        
+ Version information:
+  ml-agents: 1.1.0.dev0,
+  ml-agents-envs: 1.1.0.dev0,
+  Communicator API: 1.5.0,
+  PyTorch: 2.9.1
+/Users/round_tensor/Desktop/ml-agents-develop/ml-agents-develop/ml-agents/mlagents/torch_utils/torch.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+[INFO] Listening on port 5004. Start training by pressing the Play button in the Unity Editor.
+[INFO] Connected to Unity environment with package version 3.0.0-exp.1 and communication version 1.5.0
+[INFO] Connected new brain: DoggyAgent?team=0
+[INFO] Hyperparameters for behavior name DoggyAgent: 
+	trainer_type:	ppo
+	hyperparameters:	
+	  batch_size:	512
+	  buffer_size:	10240
+	  learning_rate:	0.0003
+	  beta:	0.005
+	  epsilon:	0.2
+	  lambd:	0.95
+	  num_epoch:	4
+	  shared_critic:	False
+	  learning_rate_schedule:	linear
+	  beta_schedule:	linear
+	  epsilon_schedule:	linear
+	checkpoint_interval:	500000
+	network_settings:	
+	  normalize:	True
+	  hidden_units:	256
+	  num_layers:	3
+	  vis_encode_type:	simple
+	  memory:	None
+	  goal_conditioning_type:	hyper
+	  deterministic:	False
+	reward_signals:	
+	  extrinsic:	
+	    gamma:	0.995
+	    strength:	1.0
+	    network_settings:	
+	      normalize:	False
+	      hidden_units:	128
+	      num_layers:	2
+	      vis_encode_type:	simple
+	      memory:	None
+	      goal_conditioning_type:	hyper
+	      deterministic:	False
+	init_path:	None
+	keep_checkpoints:	20
+	even_checkpoints:	False
+	max_steps:	2000000
+	time_horizon:	128
+	summary_freq:	10000
+	threaded:	False
+	self_play:	None
+	behavioral_cloning:	None
+[INFO] DoggyAgent. Step: 10000. Time Elapsed: 56.282 s. Mean Reward: 0.197. Std of Reward: 5.232. Training.
+[INFO] DoggyAgent. Step: 20000. Time Elapsed: 104.860 s. Mean Reward: 0.434. Std of Reward: 5.496. Training.
+[INFO] DoggyAgent. Step: 30000. Time Elapsed: 153.801 s. Mean Reward: -0.123. Std of Reward: 4.835. Training.
+[INFO] DoggyAgent. Step: 40000. Time Elapsed: 207.239 s. Mean Reward: -0.158. Std of Reward: 5.113. Training.
+[INFO] DoggyAgent. Step: 50000. Time Elapsed: 257.359 s. Mean Reward: -0.089. Std of Reward: 4.990. Training.
+[INFO] DoggyAgent. Step: 60000. Time Elapsed: 304.398 s. Mean Reward: -0.537. Std of Reward: 4.462. Training.
+[INFO] DoggyAgent. Step: 70000. Time Elapsed: 351.477 s. Mean Reward: 0.494. Std of Reward: 5.959. Training.
+[INFO] DoggyAgent. Step: 80000. Time Elapsed: 400.629 s. Mean Reward: 0.022. Std of Reward: 5.051. Training.
+[INFO] DoggyAgent. Step: 90000. Time Elapsed: 448.829 s. Mean Reward: -0.405. Std of Reward: 4.722. Training.
+[INFO] DoggyAgent. Step: 100000. Time Elapsed: 496.099 s. Mean Reward: 0.085. Std of Reward: 5.937. Training.
+[INFO] DoggyAgent. Step: 110000. Time Elapsed: 542.957 s. Mean Reward: 0.318. Std of Reward: 6.098. Training.
+[INFO] DoggyAgent. Step: 120000. Time Elapsed: 589.973 s. Mean Reward: -0.099. Std of Reward: 4.673. Training.
+[INFO] DoggyAgent. Step: 130000. Time Elapsed: 636.930 s. Mean Reward: 0.161. Std of Reward: 5.024. Training.
+[INFO] DoggyAgent. Step: 140000. Time Elapsed: 684.085 s. Mean Reward: -0.426. Std of Reward: 5.051. Training.
+[INFO] DoggyAgent. Step: 150000. Time Elapsed: 732.421 s. Mean Reward: -0.406. Std of Reward: 4.073. Training.
+[INFO] DoggyAgent. Step: 160000. Time Elapsed: 783.217 s. Mean Reward: 0.170. Std of Reward: 5.623. Training.
+[INFO] DoggyAgent. Step: 170000. Time Elapsed: 832.111 s. Mean Reward: -0.047. Std of Reward: 5.234. Training.
+[INFO] DoggyAgent. Step: 180000. Time Elapsed: 880.141 s. Mean Reward: 0.082. Std of Reward: 4.742. Training.
+[INFO] DoggyAgent. Step: 190000. Time Elapsed: 927.147 s. Mean Reward: 0.314. Std of Reward: 5.392. Training.
+[INFO] DoggyAgent. Step: 200000. Time Elapsed: 974.184 s. Mean Reward: 0.428. Std of Reward: 5.131. Training.
+[INFO] DoggyAgent. Step: 210000. Time Elapsed: 1020.983 s. Mean Reward: 0.012. Std of Reward: 4.254. Training.
+[INFO] DoggyAgent. Step: 220000. Time Elapsed: 1068.041 s. Mean Reward: 0.752. Std of Reward: 6.526. Training.
+[INFO] DoggyAgent. Step: 230000. Time Elapsed: 1116.443 s. Mean Reward: 0.192. Std of Reward: 4.989. Training.
+[INFO] DoggyAgent. Step: 240000. Time Elapsed: 1163.263 s. Mean Reward: 0.139. Std of Reward: 5.723. Training.
+[INFO] DoggyAgent. Step: 250000. Time Elapsed: 1210.097 s. Mean Reward: 0.899. Std of Reward: 5.978. Training.
+[INFO] DoggyAgent. Step: 260000. Time Elapsed: 1257.135 s. Mean Reward: 0.180. Std of Reward: 5.588. Training.
+[INFO] DoggyAgent. Step: 270000. Time Elapsed: 1304.144 s. Mean Reward: 1.490. Std of Reward: 7.146. Training.
+[INFO] DoggyAgent. Step: 280000. Time Elapsed: 1358.947 s. Mean Reward: 0.948. Std of Reward: 5.314. Training.
+[INFO] DoggyAgent. Step: 290000. Time Elapsed: 1407.982 s. Mean Reward: 2.341. Std of Reward: 7.370. Training.
+[INFO] DoggyAgent. Step: 300000. Time Elapsed: 1454.774 s. Mean Reward: 1.983. Std of Reward: 7.149. Training.
+[INFO] DoggyAgent. Step: 310000. Time Elapsed: 1501.540 s. Mean Reward: 1.667. Std of Reward: 6.994. Training.
+[INFO] DoggyAgent. Step: 320000. Time Elapsed: 1549.375 s. Mean Reward: 2.796. Std of Reward: 7.517. Training.
+[INFO] DoggyAgent. Step: 330000. Time Elapsed: 1595.657 s. Mean Reward: 3.277. Std of Reward: 7.254. Training.
+[INFO] DoggyAgent. Step: 340000. Time Elapsed: 1642.459 s. Mean Reward: 2.159. Std of Reward: 7.656. Training.
+[INFO] DoggyAgent. Step: 350000. Time Elapsed: 1690.040 s. Mean Reward: 2.517. Std of Reward: 6.940. Training.
+[INFO] DoggyAgent. Step: 360000. Time Elapsed: 1738.422 s. Mean Reward: 4.990. Std of Reward: 9.939. Training.
+[INFO] DoggyAgent. Step: 370000. Time Elapsed: 1785.169 s. Mean Reward: 4.719. Std of Reward: 8.985. Training.
+[INFO] DoggyAgent. Step: 380000. Time Elapsed: 1830.308 s. Mean Reward: 6.086. Std of Reward: 10.857. Training.
+[INFO] DoggyAgent. Step: 390000. Time Elapsed: 1876.941 s. Mean Reward: 4.316. Std of Reward: 9.360. Training.
+[INFO] DoggyAgent. Step: 400000. Time Elapsed: 1923.675 s. Mean Reward: 6.789. Std of Reward: 10.932. Training.
+[INFO] DoggyAgent. Step: 410000. Time Elapsed: 1970.333 s. Mean Reward: 5.724. Std of Reward: 10.532. Training.
+[INFO] DoggyAgent. Step: 420000. Time Elapsed: 2016.970 s. Mean Reward: 7.073. Std of Reward: 10.058. Training.
+[INFO] DoggyAgent. Step: 430000. Time Elapsed: 2064.421 s. Mean Reward: 6.718. Std of Reward: 10.108. Training.
+[INFO] DoggyAgent. Step: 440000. Time Elapsed: 2115.640 s. Mean Reward: 7.913. Std of Reward: 11.051. Training.
+[INFO] DoggyAgent. Step: 450000. Time Elapsed: 2164.751 s. Mean Reward: 11.298. Std of Reward: 13.955. Training.
+[INFO] DoggyAgent. Step: 460000. Time Elapsed: 2216.352 s. Mean Reward: 9.035. Std of Reward: 11.589. Training.
+[INFO] DoggyAgent. Step: 470000. Time Elapsed: 2264.058 s. Mean Reward: 11.239. Std of Reward: 13.323. Training.
+[INFO] DoggyAgent. Step: 480000. Time Elapsed: 2310.614 s. Mean Reward: 9.425. Std of Reward: 11.850. Training.
+[INFO] DoggyAgent. Step: 490000. Time Elapsed: 2356.867 s. Mean Reward: 7.229. Std of Reward: 11.163. Training.
+[INFO] DoggyAgent. Step: 500000. Time Elapsed: 2402.959 s. Mean Reward: 12.191. Std of Reward: 12.704. Training.
+/Users/round_tensor/Desktop/ml-agents-develop/ml-agents-develop/ml-agents/mlagents/trainers/torch_entities/model_serialization.py:164: UserWarning: # 'dynamic_axes' is not recommended when dynamo=True, and may lead to 'torch._dynamo.exc.UserError: Constraints violated.' Supply the 'dynamic_shapes' argument instead if export is unsuccessful.
+  torch.onnx.export(
+W1222 07:09:47.437000 12058 site-packages/torch/onnx/_internal/exporter/_compat.py:114] Setting ONNX exporter to use operator set version 18 because the requested opset_version 9 is a lower version than we have implementations for. Automatic version conversion will be performed, which may not be successful at converting to the requested version. If version conversion is unsuccessful, the opset version of the exported model will be kept at 18. Please consider setting opset_version >=18 to leverage latest ONNX features
+[torch.onnx] Obtain model graph for `SimpleActor([...]` with `torch.export.export(..., strict=False)`...
+[torch.onnx] Obtain model graph for `SimpleActor([...]` with `torch.export.export(..., strict=False)`... ✅
+[torch.onnx] Run decomposition...
+[torch.onnx] Run decomposition... ✅
+[torch.onnx] Translate the graph into ONNX...
+[torch.onnx] Translate the graph into ONNX... ✅
+The model version conversion is not supported by the onnxscript version converter and fallback is enabled. The model will be converted using the onnx C API (target version: 9).
+Failed to convert the model to the target version 9 using the ONNX C API. The model was not modified
+Traceback (most recent call last):
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/mlagents_2/lib/python3.10/site-packages/onnxscript/version_converter/__init__.py", line 127, in call
+    converted_proto = _c_api_utils.call_onnx_api(
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/mlagents_2/lib/python3.10/site-packages/onnxscript/version_converter/_c_api_utils.py", line 65, in call_onnx_api
+    result = func(proto)
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/mlagents_2/lib/python3.10/site-packages/onnxscript/version_converter/__init__.py", line 122, in _partial_convert_version
+    return onnx.version_converter.convert_version(
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/mlagents_2/lib/python3.10/site-packages/onnx/version_converter.py", line 39, in convert_version
+    converted_model_str = C.convert_version(model_str, target_version)
+RuntimeError: /Users/runner/work/onnx/onnx/onnx/version_converter/BaseConverter.h:68: adapter_lookup: Assertion `false` failed: No Adapter From Version $16 for Identity
+Applied 5 of general pattern rewrite rules.
+Skipped deduplication of initializer 'version_number' as it is a graph input or output
+Skipped deduplication of initializer 'memory_size' as it is a graph input or output
+Skipped deduplication of initializer 'continuous_action_output_shape' as it is a graph input or output
+Skipped deduplication of initializer 'discrete_action_output_shape' as it is a graph input or output
+[INFO] Exported results/dog_new_v2/DoggyAgent/DoggyAgent-499960.onnx
+[INFO] DoggyAgent. Step: 510000. Time Elapsed: 2451.524 s. Mean Reward: 16.007. Std of Reward: 12.675. Training.
+[INFO] DoggyAgent. Step: 520000. Time Elapsed: 2500.971 s. Mean Reward: 13.231. Std of Reward: 12.283. Training.
+[INFO] DoggyAgent. Step: 530000. Time Elapsed: 2549.779 s. Mean Reward: 17.299. Std of Reward: 13.730. Training.
+[INFO] DoggyAgent. Step: 540000. Time Elapsed: 2597.893 s. Mean Reward: 14.553. Std of Reward: 13.632. Training.
+[INFO] DoggyAgent. Step: 550000. Time Elapsed: 2644.803 s. Mean Reward: 14.437. Std of Reward: 13.526. Training.
+[INFO] DoggyAgent. Step: 560000. Time Elapsed: 2690.976 s. Mean Reward: 13.692. Std of Reward: 12.502. Training.
+[INFO] DoggyAgent. Step: 570000. Time Elapsed: 2737.650 s. Mean Reward: 15.413. Std of Reward: 13.616. Training.
+[INFO] DoggyAgent. Step: 580000. Time Elapsed: 2783.906 s. Mean Reward: 17.590. Std of Reward: 14.018. Training.
+[INFO] DoggyAgent. Step: 590000. Time Elapsed: 2833.854 s. Mean Reward: 19.114. Std of Reward: 13.934. Training.
+[INFO] DoggyAgent. Step: 600000. Time Elapsed: 2888.051 s. Mean Reward: 15.910. Std of Reward: 12.078. Training.
+[INFO] DoggyAgent. Step: 610000. Time Elapsed: 2934.950 s. Mean Reward: 17.596. Std of Reward: 13.375. Training.
+[INFO] DoggyAgent. Step: 620000. Time Elapsed: 2981.814 s. Mean Reward: 21.722. Std of Reward: 12.581. Training.
+[INFO] DoggyAgent. Step: 630000. Time Elapsed: 3028.747 s. Mean Reward: 17.212. Std of Reward: 14.200. Training.
+[INFO] DoggyAgent. Step: 640000. Time Elapsed: 3075.710 s. Mean Reward: 20.421. Std of Reward: 12.865. Training.
+[INFO] DoggyAgent. Step: 650000. Time Elapsed: 3122.673 s. Mean Reward: 19.003. Std of Reward: 13.114. Training.
+[INFO] DoggyAgent. Step: 660000. Time Elapsed: 3173.420 s. Mean Reward: 22.237. Std of Reward: 12.680. Training.
+[INFO] DoggyAgent. Step: 670000. Time Elapsed: 3220.145 s. Mean Reward: 21.947. Std of Reward: 12.537. Training.
+[INFO] DoggyAgent. Step: 680000. Time Elapsed: 3272.077 s. Mean Reward: 24.464. Std of Reward: 12.272. Training.
+[INFO] DoggyAgent. Step: 690000. Time Elapsed: 3319.144 s. Mean Reward: 22.355. Std of Reward: 13.379. Training.
+[INFO] DoggyAgent. Step: 700000. Time Elapsed: 3367.348 s. Mean Reward: 23.400. Std of Reward: 13.121. Training.
+[INFO] DoggyAgent. Step: 710000. Time Elapsed: 3413.477 s. Mean Reward: 23.549. Std of Reward: 13.062. Training.
+[INFO] DoggyAgent. Step: 720000. Time Elapsed: 3447.012 s. Mean Reward: 23.855. Std of Reward: 11.650. Training.
+[INFO] DoggyAgent. Step: 730000. Time Elapsed: 3478.768 s. Mean Reward: 22.891. Std of Reward: 12.498. Training.
+[INFO] DoggyAgent. Step: 740000. Time Elapsed: 3511.854 s. Mean Reward: 25.095. Std of Reward: 11.446. Training.
+[INFO] DoggyAgent. Step: 750000. Time Elapsed: 3544.663 s. Mean Reward: 26.497. Std of Reward: 10.810. Training.
+[INFO] DoggyAgent. Step: 760000. Time Elapsed: 3577.505 s. Mean Reward: 25.878. Std of Reward: 11.606. Training.
+[INFO] DoggyAgent. Step: 770000. Time Elapsed: 3610.506 s. Mean Reward: 25.270. Std of Reward: 10.634. Training.
+[INFO] DoggyAgent. Step: 780000. Time Elapsed: 3643.121 s. Mean Reward: 23.852. Std of Reward: 13.857. Training.
+[INFO] DoggyAgent. Step: 790000. Time Elapsed: 3676.272 s. Mean Reward: 26.298. Std of Reward: 10.776. Training.
+[INFO] DoggyAgent. Step: 800000. Time Elapsed: 3709.405 s. Mean Reward: 26.125. Std of Reward: 10.684. Training.
+[INFO] DoggyAgent. Step: 810000. Time Elapsed: 3742.494 s. Mean Reward: 26.110. Std of Reward: 10.609. Training.
+[INFO] DoggyAgent. Step: 820000. Time Elapsed: 3776.203 s. Mean Reward: 25.158. Std of Reward: 10.586. Training.
+[INFO] DoggyAgent. Step: 830000. Time Elapsed: 3810.225 s. Mean Reward: 26.926. Std of Reward: 10.301. Training.
+[INFO] DoggyAgent. Step: 840000. Time Elapsed: 3844.616 s. Mean Reward: 29.125. Std of Reward: 10.656. Training.
+[INFO] DoggyAgent. Step: 850000. Time Elapsed: 3879.279 s. Mean Reward: 25.482. Std of Reward: 10.166. Training.
+[INFO] DoggyAgent. Step: 860000. Time Elapsed: 3913.515 s. Mean Reward: 26.060. Std of Reward: 11.967. Training.
+[INFO] DoggyAgent. Step: 870000. Time Elapsed: 3949.554 s. Mean Reward: 27.789. Std of Reward: 8.552. Training.
+[INFO] DoggyAgent. Step: 880000. Time Elapsed: 3985.747 s. Mean Reward: 27.809. Std of Reward: 11.875. Training.
+[INFO] DoggyAgent. Step: 890000. Time Elapsed: 4021.744 s. Mean Reward: 26.907. Std of Reward: 12.160. Training.
+[INFO] DoggyAgent. Step: 900000. Time Elapsed: 4056.937 s. Mean Reward: 26.231. Std of Reward: 11.741. Training.
+[INFO] DoggyAgent. Step: 910000. Time Elapsed: 4092.207 s. Mean Reward: 28.740. Std of Reward: 10.758. Training.
+[INFO] DoggyAgent. Step: 920000. Time Elapsed: 4126.971 s. Mean Reward: 28.380. Std of Reward: 10.501. Training.
+[INFO] DoggyAgent. Step: 930000. Time Elapsed: 4164.435 s. Mean Reward: 26.292. Std of Reward: 10.764. Training.
+[INFO] DoggyAgent. Step: 940000. Time Elapsed: 4199.705 s. Mean Reward: 27.518. Std of Reward: 11.840. Training.
+[INFO] DoggyAgent. Step: 950000. Time Elapsed: 4234.144 s. Mean Reward: 27.526. Std of Reward: 10.334. Training.
+[INFO] DoggyAgent. Step: 960000. Time Elapsed: 4270.598 s. Mean Reward: 26.891. Std of Reward: 10.278. Training.
+[INFO] DoggyAgent. Step: 970000. Time Elapsed: 4307.509 s. Mean Reward: 26.167. Std of Reward: 10.875. Training.
+[INFO] DoggyAgent. Step: 980000. Time Elapsed: 4342.660 s. Mean Reward: 27.741. Std of Reward: 11.283. Training.
+[INFO] DoggyAgent. Step: 990000. Time Elapsed: 4378.449 s. Mean Reward: 28.535. Std of Reward: 10.894. Training.
+[INFO] DoggyAgent. Step: 1000000. Time Elapsed: 4412.730 s. Mean Reward: 29.814. Std of Reward: 10.583. Training.
+/Users/round_tensor/Desktop/ml-agents-develop/ml-agents-develop/ml-agents/mlagents/trainers/torch_entities/model_serialization.py:164: UserWarning: # 'dynamic_axes' is not recommended when dynamo=True, and may lead to 'torch._dynamo.exc.UserError: Constraints violated.' Supply the 'dynamic_shapes' argument instead if export is unsuccessful.
+  torch.onnx.export(
+W1222 07:43:16.870000 12058 site-packages/torch/onnx/_internal/exporter/_compat.py:114] Setting ONNX exporter to use operator set version 18 because the requested opset_version 9 is a lower version than we have implementations for. Automatic version conversion will be performed, which may not be successful at converting to the requested version. If version conversion is unsuccessful, the opset version of the exported model will be kept at 18. Please consider setting opset_version >=18 to leverage latest ONNX features
+[torch.onnx] Obtain model graph for `SimpleActor([...]` with `torch.export.export(..., strict=False)`...
+[torch.onnx] Obtain model graph for `SimpleActor([...]` with `torch.export.export(..., strict=False)`... ✅
+[torch.onnx] Run decomposition...
+[torch.onnx] Run decomposition... ✅
+[torch.onnx] Translate the graph into ONNX...
+[torch.onnx] Translate the graph into ONNX... ✅
+The model version conversion is not supported by the onnxscript version converter and fallback is enabled. The model will be converted using the onnx C API (target version: 9).
+Failed to convert the model to the target version 9 using the ONNX C API. The model was not modified
+Traceback (most recent call last):
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/mlagents_2/lib/python3.10/site-packages/onnxscript/version_converter/__init__.py", line 127, in call
+    converted_proto = _c_api_utils.call_onnx_api(
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/mlagents_2/lib/python3.10/site-packages/onnxscript/version_converter/_c_api_utils.py", line 65, in call_onnx_api
+    result = func(proto)
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/mlagents_2/lib/python3.10/site-packages/onnxscript/version_converter/__init__.py", line 122, in _partial_convert_version
+    return onnx.version_converter.convert_version(
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/mlagents_2/lib/python3.10/site-packages/onnx/version_converter.py", line 39, in convert_version
+    converted_model_str = C.convert_version(model_str, target_version)
+RuntimeError: /Users/runner/work/onnx/onnx/onnx/version_converter/BaseConverter.h:68: adapter_lookup: Assertion `false` failed: No Adapter From Version $16 for Identity
+Applied 5 of general pattern rewrite rules.
+Skipped deduplication of initializer 'version_number' as it is a graph input or output
+Skipped deduplication of initializer 'memory_size' as it is a graph input or output
+Skipped deduplication of initializer 'continuous_action_output_shape' as it is a graph input or output
+Skipped deduplication of initializer 'discrete_action_output_shape' as it is a graph input or output
+[INFO] Exported results/dog_new_v2/DoggyAgent/DoggyAgent-999948.onnx
+[INFO] DoggyAgent. Step: 1010000. Time Elapsed: 4449.694 s. Mean Reward: 27.101. Std of Reward: 9.409. Training.
+[INFO] DoggyAgent. Step: 1020000. Time Elapsed: 4484.804 s. Mean Reward: 27.925. Std of Reward: 10.561. Training.
+[INFO] DoggyAgent. Step: 1030000. Time Elapsed: 4520.732 s. Mean Reward: 27.249. Std of Reward: 9.534. Training.
+[INFO] DoggyAgent. Step: 1040000. Time Elapsed: 4556.061 s. Mean Reward: 29.678. Std of Reward: 10.550. Training.
+[INFO] DoggyAgent. Step: 1050000. Time Elapsed: 4591.470 s. Mean Reward: 29.456. Std of Reward: 9.918. Training.
+[INFO] DoggyAgent. Step: 1060000. Time Elapsed: 4626.074 s. Mean Reward: 28.524. Std of Reward: 9.971. Training.
+[INFO] DoggyAgent. Step: 1070000. Time Elapsed: 4660.586 s. Mean Reward: 30.178. Std of Reward: 10.041. Training.
+[INFO] DoggyAgent. Step: 1080000. Time Elapsed: 4694.227 s. Mean Reward: 29.648. Std of Reward: 8.450. Training.
+[INFO] DoggyAgent. Step: 1090000. Time Elapsed: 4730.536 s. Mean Reward: 29.562. Std of Reward: 8.832. Training.
+[INFO] DoggyAgent. Step: 1100000. Time Elapsed: 4763.362 s. Mean Reward: 27.694. Std of Reward: 11.339. Training.
+[INFO] DoggyAgent. Step: 1110000. Time Elapsed: 4796.604 s. Mean Reward: 26.482. Std of Reward: 9.617. Training.
+[INFO] DoggyAgent. Step: 1120000. Time Elapsed: 4829.140 s. Mean Reward: 27.729. Std of Reward: 9.266. Training.
+[INFO] DoggyAgent. Step: 1130000. Time Elapsed: 4861.804 s. Mean Reward: 28.333. Std of Reward: 8.847. Training.
+[INFO] DoggyAgent. Step: 1140000. Time Elapsed: 4894.367 s. Mean Reward: 29.078. Std of Reward: 9.877. Training.
+[INFO] DoggyAgent. Step: 1150000. Time Elapsed: 4927.042 s. Mean Reward: 28.787. Std of Reward: 10.996. Training.
+[INFO] DoggyAgent. Step: 1160000. Time Elapsed: 4959.543 s. Mean Reward: 28.233. Std of Reward: 10.743. Training.
+[INFO] DoggyAgent. Step: 1170000. Time Elapsed: 4992.383 s. Mean Reward: 28.173. Std of Reward: 9.394. Training.
+[INFO] DoggyAgent. Step: 1180000. Time Elapsed: 5024.796 s. Mean Reward: 29.091. Std of Reward: 8.425. Training.
+[INFO] DoggyAgent. Step: 1190000. Time Elapsed: 5058.377 s. Mean Reward: 28.533. Std of Reward: 10.263. Training.
+[INFO] DoggyAgent. Step: 1200000. Time Elapsed: 5090.751 s. Mean Reward: 28.230. Std of Reward: 9.293. Training.
+[INFO] DoggyAgent. Step: 1210000. Time Elapsed: 5123.341 s. Mean Reward: 29.798. Std of Reward: 10.101. Training.
+[INFO] DoggyAgent. Step: 1220000. Time Elapsed: 5156.290 s. Mean Reward: 27.157. Std of Reward: 9.017. Training.
+[INFO] DoggyAgent. Step: 1230000. Time Elapsed: 5189.386 s. Mean Reward: 27.431. Std of Reward: 9.133. Training.
+[INFO] DoggyAgent. Step: 1240000. Time Elapsed: 5222.498 s. Mean Reward: 30.321. Std of Reward: 8.288. Training.
+[INFO] DoggyAgent. Step: 1250000. Time Elapsed: 5255.542 s. Mean Reward: 28.176. Std of Reward: 10.479. Training.
+[INFO] DoggyAgent. Step: 1260000. Time Elapsed: 5288.647 s. Mean Reward: 30.093. Std of Reward: 8.959. Training.
+[INFO] DoggyAgent. Step: 1270000. Time Elapsed: 5321.730 s. Mean Reward: 27.630. Std of Reward: 10.495. Training.
+[INFO] DoggyAgent. Step: 1280000. Time Elapsed: 5354.660 s. Mean Reward: 29.953. Std of Reward: 9.349. Training.
+[INFO] DoggyAgent. Step: 1290000. Time Elapsed: 5388.720 s. Mean Reward: 28.811. Std of Reward: 8.786. Training.
+[INFO] DoggyAgent. Step: 1300000. Time Elapsed: 5422.689 s. Mean Reward: 30.195. Std of Reward: 9.556. Training.
+[INFO] DoggyAgent. Step: 1310000. Time Elapsed: 5456.901 s. Mean Reward: 28.821. Std of Reward: 10.288. Training.
+[INFO] DoggyAgent. Step: 1320000. Time Elapsed: 5490.938 s. Mean Reward: 27.808. Std of Reward: 9.881. Training.
+[INFO] DoggyAgent. Step: 1330000. Time Elapsed: 5525.098 s. Mean Reward: 28.883. Std of Reward: 8.827. Training.
+[INFO] DoggyAgent. Step: 1340000. Time Elapsed: 5559.019 s. Mean Reward: 28.011. Std of Reward: 8.836. Training.
+[INFO] DoggyAgent. Step: 1350000. Time Elapsed: 5593.454 s. Mean Reward: 29.399. Std of Reward: 10.235. Training.
+[INFO] DoggyAgent. Step: 1360000. Time Elapsed: 5627.467 s. Mean Reward: 27.969. Std of Reward: 9.127. Training.
+[INFO] DoggyAgent. Step: 1370000. Time Elapsed: 5662.533 s. Mean Reward: 28.641. Std of Reward: 8.406. Training.
+[INFO] DoggyAgent. Step: 1380000. Time Elapsed: 5697.681 s. Mean Reward: 29.106. Std of Reward: 8.589. Training.
+[INFO] DoggyAgent. Step: 1390000. Time Elapsed: 5732.047 s. Mean Reward: 27.671. Std of Reward: 9.569. Training.
+[INFO] DoggyAgent. Step: 1400000. Time Elapsed: 5765.476 s. Mean Reward: 29.680. Std of Reward: 9.080. Training.
+[INFO] DoggyAgent. Step: 1410000. Time Elapsed: 5801.429 s. Mean Reward: 27.575. Std of Reward: 8.710. Training.
+[INFO] DoggyAgent. Step: 1420000. Time Elapsed: 5837.685 s. Mean Reward: 29.511. Std of Reward: 10.351. Training.
+[INFO] DoggyAgent. Step: 1430000. Time Elapsed: 5872.436 s. Mean Reward: 29.049. Std of Reward: 9.998. Training.
+[INFO] DoggyAgent. Step: 1440000. Time Elapsed: 5911.942 s. Mean Reward: 29.037. Std of Reward: 9.452. Training.
+[INFO] DoggyAgent. Step: 1450000. Time Elapsed: 5949.270 s. Mean Reward: 28.565. Std of Reward: 10.014. Training.
+[INFO] DoggyAgent. Step: 1460000. Time Elapsed: 5984.549 s. Mean Reward: 28.462. Std of Reward: 9.624. Training.
+[INFO] DoggyAgent. Step: 1470000. Time Elapsed: 6018.764 s. Mean Reward: 28.758. Std of Reward: 8.621. Training.
+[INFO] DoggyAgent. Step: 1480000. Time Elapsed: 6054.772 s. Mean Reward: 28.858. Std of Reward: 9.310. Training.
+[INFO] DoggyAgent. Step: 1490000. Time Elapsed: 6087.576 s. Mean Reward: 28.320. Std of Reward: 9.110. Training.
+[INFO] DoggyAgent. Step: 1500000. Time Elapsed: 6121.111 s. Mean Reward: 28.099. Std of Reward: 8.899. Training.
+/Users/round_tensor/Desktop/ml-agents-develop/ml-agents-develop/ml-agents/mlagents/trainers/torch_entities/model_serialization.py:164: UserWarning: # 'dynamic_axes' is not recommended when dynamo=True, and may lead to 'torch._dynamo.exc.UserError: Constraints violated.' Supply the 'dynamic_shapes' argument instead if export is unsuccessful.
+  torch.onnx.export(
+W1222 08:11:45.250000 12058 site-packages/torch/onnx/_internal/exporter/_compat.py:114] Setting ONNX exporter to use operator set version 18 because the requested opset_version 9 is a lower version than we have implementations for. Automatic version conversion will be performed, which may not be successful at converting to the requested version. If version conversion is unsuccessful, the opset version of the exported model will be kept at 18. Please consider setting opset_version >=18 to leverage latest ONNX features
+[torch.onnx] Obtain model graph for `SimpleActor([...]` with `torch.export.export(..., strict=False)`...
+[torch.onnx] Obtain model graph for `SimpleActor([...]` with `torch.export.export(..., strict=False)`... ✅
+[torch.onnx] Run decomposition...
+[torch.onnx] Run decomposition... ✅
+[torch.onnx] Translate the graph into ONNX...
+[torch.onnx] Translate the graph into ONNX... ✅
+The model version conversion is not supported by the onnxscript version converter and fallback is enabled. The model will be converted using the onnx C API (target version: 9).
+Failed to convert the model to the target version 9 using the ONNX C API. The model was not modified
+Traceback (most recent call last):
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/mlagents_2/lib/python3.10/site-packages/onnxscript/version_converter/__init__.py", line 127, in call
+    converted_proto = _c_api_utils.call_onnx_api(
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/mlagents_2/lib/python3.10/site-packages/onnxscript/version_converter/_c_api_utils.py", line 65, in call_onnx_api
+    result = func(proto)
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/mlagents_2/lib/python3.10/site-packages/onnxscript/version_converter/__init__.py", line 122, in _partial_convert_version
+    return onnx.version_converter.convert_version(
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/mlagents_2/lib/python3.10/site-packages/onnx/version_converter.py", line 39, in convert_version
+    converted_model_str = C.convert_version(model_str, target_version)
+RuntimeError: /Users/runner/work/onnx/onnx/onnx/version_converter/BaseConverter.h:68: adapter_lookup: Assertion `false` failed: No Adapter From Version $16 for Identity
+Applied 5 of general pattern rewrite rules.
+Skipped deduplication of initializer 'version_number' as it is a graph input or output
+Skipped deduplication of initializer 'memory_size' as it is a graph input or output
+Skipped deduplication of initializer 'continuous_action_output_shape' as it is a graph input or output
+Skipped deduplication of initializer 'discrete_action_output_shape' as it is a graph input or output
+[INFO] Exported results/dog_new_v2/DoggyAgent/DoggyAgent-1499985.onnx
+[INFO] DoggyAgent. Step: 1510000. Time Elapsed: 6154.736 s. Mean Reward: 29.451. Std of Reward: 8.684. Training.
+[INFO] DoggyAgent. Step: 1520000. Time Elapsed: 6187.983 s. Mean Reward: 28.441. Std of Reward: 9.316. Training.
+[INFO] DoggyAgent. Step: 1530000. Time Elapsed: 6221.284 s. Mean Reward: 28.244. Std of Reward: 9.982. Training.
+[INFO] DoggyAgent. Step: 1540000. Time Elapsed: 6254.577 s. Mean Reward: 28.728. Std of Reward: 9.403. Training.
+[INFO] DoggyAgent. Step: 1550000. Time Elapsed: 6288.379 s. Mean Reward: 28.022. Std of Reward: 9.863. Training.
+[INFO] DoggyAgent. Step: 1560000. Time Elapsed: 6321.528 s. Mean Reward: 28.000. Std of Reward: 9.043. Training.
+[INFO] DoggyAgent. Step: 1570000. Time Elapsed: 6357.398 s. Mean Reward: 27.318. Std of Reward: 10.148. Training.
+^C[INFO] Learning was interrupted. Please wait while the graph is generated.
+/Users/round_tensor/Desktop/ml-agents-develop/ml-agents-develop/ml-agents/mlagents/trainers/torch_entities/model_serialization.py:164: UserWarning: # 'dynamic_axes' is not recommended when dynamo=True, and may lead to 'torch._dynamo.exc.UserError: Constraints violated.' Supply the 'dynamic_shapes' argument instead if export is unsuccessful.
+  torch.onnx.export(
+W1222 08:16:12.803000 12058 site-packages/torch/onnx/_internal/exporter/_compat.py:114] Setting ONNX exporter to use operator set version 18 because the requested opset_version 9 is a lower version than we have implementations for. Automatic version conversion will be performed, which may not be successful at converting to the requested version. If version conversion is unsuccessful, the opset version of the exported model will be kept at 18. Please consider setting opset_version >=18 to leverage latest ONNX features
+[torch.onnx] Obtain model graph for `SimpleActor([...]` with `torch.export.export(..., strict=False)`...
+[torch.onnx] Obtain model graph for `SimpleActor([...]` with `torch.export.export(..., strict=False)`... ✅
+[torch.onnx] Run decomposition...
+^CTraceback (most recent call last):
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/mlagents_2/bin/mlagents-learn", line 7, in <module>
+    sys.exit(main())
+  File "/Users/round_tensor/Desktop/ml-agents-develop/ml-agents-develop/ml-agents/mlagents/trainers/learn.py", line 270, in main
+    run_cli(parse_command_line())
+  File "/Users/round_tensor/Desktop/ml-agents-develop/ml-agents-develop/ml-agents/mlagents/trainers/learn.py", line 266, in run_cli
+    run_training(run_seed, options, num_areas)
+  File "/Users/round_tensor/Desktop/ml-agents-develop/ml-agents-develop/ml-agents/mlagents/trainers/learn.py", line 138, in run_training
+    tc.start_learning(env_manager)
+  File "/Users/round_tensor/Desktop/ml-agents-develop/ml-agents-develop/ml-agents-envs/mlagents_envs/timers.py", line 305, in wrapped
+    return func(*args, **kwargs)
+  File "/Users/round_tensor/Desktop/ml-agents-develop/ml-agents-develop/ml-agents/mlagents/trainers/trainer_controller.py", line 200, in start_learning
+    self._save_models()
+  File "/Users/round_tensor/Desktop/ml-agents-develop/ml-agents-develop/ml-agents-envs/mlagents_envs/timers.py", line 305, in wrapped
+    return func(*args, **kwargs)
+  File "/Users/round_tensor/Desktop/ml-agents-develop/ml-agents-develop/ml-agents/mlagents/trainers/trainer_controller.py", line 80, in _save_models
+    self.trainers[brain_name].save_model()
+  File "/Users/round_tensor/Desktop/ml-agents-develop/ml-agents-develop/ml-agents/mlagents/trainers/trainer/rl_trainer.py", line 172, in save_model
+    model_checkpoint = self._checkpoint()
+  File "/Users/round_tensor/Desktop/ml-agents-develop/ml-agents-develop/ml-agents-envs/mlagents_envs/timers.py", line 305, in wrapped
+    return func(*args, **kwargs)
+  File "/Users/round_tensor/Desktop/ml-agents-develop/ml-agents-develop/ml-agents/mlagents/trainers/trainer/rl_trainer.py", line 144, in _checkpoint
+    export_path, auxillary_paths = self.model_saver.save_checkpoint(
+  File "/Users/round_tensor/Desktop/ml-agents-develop/ml-agents-develop/ml-agents/mlagents/trainers/model_saver/torch_model_saver.py", line 60, in save_checkpoint
+    self.export(checkpoint_path, behavior_name)
+  File "/Users/round_tensor/Desktop/ml-agents-develop/ml-agents-develop/ml-agents/mlagents/trainers/model_saver/torch_model_saver.py", line 65, in export
+    self.exporter.export_policy_model(output_filepath)
+  File "/Users/round_tensor/Desktop/ml-agents-develop/ml-agents-develop/ml-agents/mlagents/trainers/torch_entities/model_serialization.py", line 164, in export_policy_model
+    torch.onnx.export(
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/mlagents_2/lib/python3.10/site-packages/torch/onnx/__init__.py", line 296, in export
+    return _compat.export_compat(
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/mlagents_2/lib/python3.10/site-packages/torch/onnx/_internal/exporter/_compat.py", line 143, in export_compat
+    onnx_program = _core.export(
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/mlagents_2/lib/python3.10/site-packages/torch/onnx/_internal/exporter/_flags.py", line 23, in wrapper
+    return func(*args, **kwargs)
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/mlagents_2/lib/python3.10/site-packages/torch/onnx/_internal/exporter/_core.py", line 1416, in export
+    decomposed_program = _prepare_exported_program_for_export(
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/mlagents_2/lib/python3.10/site-packages/torch/onnx/_internal/exporter/_core.py", line 980, in _prepare_exported_program_for_export
+    exported_program = _fx_passes.decompose_with_registry(exported_program, registry)
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/mlagents_2/lib/python3.10/site-packages/torch/onnx/_internal/exporter/_fx_passes.py", line 18, in decompose_with_registry
+    decomp_table = _decomp.create_onnx_friendly_decomposition_table(onnx_registered_ops)
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/mlagents_2/lib/python3.10/site-packages/torch/onnx/_internal/exporter/_decomp.py", line 56, in create_onnx_friendly_decomposition_table
+    torch.export.default_decompositions().items(),  # type: ignore[attr-defined]
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/mlagents_2/lib/python3.10/site-packages/torch/export/decomp_utils.py", line 138, in items
+    self._materialize_if_needed()
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/mlagents_2/lib/python3.10/site-packages/torch/export/decomp_utils.py", line 156, in _materialize_if_needed
+    self.materialize()
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/mlagents_2/lib/python3.10/site-packages/torch/export/decomp_utils.py", line 142, in materialize
+    for op in _collect_all_valid_cia_ops():
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/mlagents_2/lib/python3.10/site-packages/torch/_export/utils.py", line 1330, in _collect_all_valid_cia_ops
+    cia_ops |= _collect_all_valid_cia_ops_for_namespace(op_namespace)
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/mlagents_2/lib/python3.10/site-packages/torch/_export/utils.py", line 1295, in _collect_all_valid_cia_ops_for_namespace
+    _materialize_cpp_cia_ops()
+  File "/opt/homebrew/Caskroom/miniconda/base/envs/mlagents_2/lib/python3.10/site-packages/torch/_export/utils.py", line 1231, in _materialize_cpp_cia_ops
+    cia_ops = torch._C._dispatch_get_registrations_for_dispatch_key(
+KeyboardInterrupt
+^C
